@@ -1,0 +1,20 @@
+<!doctype.html>
+<html>
+  <head>
+     <title>My First Website</title>
+      </head>
+  <body>
+    <h1>Hello, im Marie!</h1>
+    <p>Welcome to my first website. </p>
+    <h2>About me</h2>
+    <p> I'm a Business Information Technology graduate
+        exploring technology, data and web development.
+    </p>
+    <h2>My Interest</h2>
+    <ul> 
+      <li>Data Analysis</li>
+        <li>Web Development</li>
+        <li>Technology</li>
+    </ul>
+  </body>
+</html>
